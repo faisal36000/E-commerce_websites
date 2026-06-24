@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection | Valencia Pakistan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <h1>VALENCIA PAKISTAN</h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="collection.html">Collection</a></li>
+                <li><a href="index.html#new-arrivals">New Arrivals</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <a href="#" id="openCartBtn" class="cart-btn">CART <span id="cartCount">0</span></a>
+        </div>
+    </header>
+
+    <main class="collection-page">
+        <section class="collection-hero">
+            <div class="collection-hero-overlay"></div>
+            <div class="collection-hero-copy">
+                <span class="eyebrow">Premium Footwear</span>
+                <h1>Discover the Valencia Collection</h1>
+                <p>Experience premium styles, elegant silhouettes, and craftsmanship designed for every season.</p>
+            </div>
+        </section>
+
+        <section class="collection-grid-section">
+            <div class="section-title">
+                <h2>All Footwear Products</h2>
+                <hr>
+            </div>
+
+            <div class="collection-grid" id="collectionGrid"></div>
+        </section>
+    </main>
+
+    <div id="productModal" class="product-modal">
+        <div class="product-modal-overlay" id="modalOverlay"></div>
+        <div class="product-modal-content">
+            <button id="modalCloseBtn" class="modal-close-btn">×</button>
+            <div class="product-modal-body">
+                <div class="product-modal-image">
+                    <img id="modalImage" src="" alt="Product Image">
+                </div>
+                <div class="product-modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p class="product-modal-price" id="modalPrice"></p>
+                    <p id="modalDescription"></p>
+                    <button id="modalAddToCart" class="add-to-cart modal-add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h3>Valencia Pakistan</h3>
+                <p>Premium Quality, Unique Style. We bring the finest footwear to your collection.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p>Email: info@valenciapakistan.com</p>
+                <p>Payment Mode: Cash on Delivery</p>
+                <p>helpline: 0336-0183881</p>
+                <p>Landline: 021-33332997</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cartDrawerOverlay" class="cart-drawer-overlay"></div>
+    <aside id="cartDrawer" class="cart-drawer">
+        <div class="cart-drawer-header">
+            <div>
+                <p class="cart-drawer-label">Your Cart</p>
+                <p class="cart-drawer-subtitle">Premium shoes ready to checkout</p>
+            </div>
+            <button id="closeCartBtn" class="cart-drawer-close">×</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-drawer-footer">
+            <div class="cart-summary delivery-row">
+                <span>Delivery</span>
+                <strong id="cartDelivery">Rs. 200</strong>
+            </div>
+            <div class="cart-summary total-row">
+                <span>Total</span>
+                <strong id="cartTotal">Rs. 0</strong>
+            </div>
+            <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+        </div>
+    </aside>
+
+    <div id="checkoutModal" class="checkout-modal">
+        <div class="checkout-modal-overlay" id="checkoutModalOverlay"></div>
+        <div class="checkout-modal-content">
+            <button id="checkoutCloseBtn" class="checkout-close-btn">×</button>
+            <div class="checkout-modal-body">
+                <h2>Checkout Summary</h2>
+                <p>Your order total including delivery charges is shown below.</p>
+                <div class="checkout-details">
+                    <div><span>Subtotal</span><strong id="checkoutSubtotal">Rs. 0</strong></div>
+                    <div><span>Delivery</span><strong>Rs. 200</strong></div>
+                    <div class="checkout-total"><span>Total</span><strong id="checkoutTotal">Rs. 0</strong></div>
+                </div>
+                <button id="completeCheckoutBtn" class="checkout-btn">Complete Purchase</button>
+            </div>
+        </div>
+    </div>
+    <script src="collection.js"></script>
+</body>
+</html>
